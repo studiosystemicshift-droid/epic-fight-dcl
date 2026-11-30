@@ -1,6 +1,6 @@
-# SDK7 Empty Scene Template
+# epic-fight-dcl
 
-The empty scene template used by the Creator Hub when you create a new scene. It contains the minimal files for a Decentraland SDK7 scene project.
+Epic Fight is a Decentraland SDK7 boss encounter built for Game Over 2026: The Final Boss Fight.
 
 ## Try it out
 
